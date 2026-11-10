@@ -1304,11 +1304,11 @@ if page == "🏠  Home":
                                 "Cytotoxicity": cyt_status,
                                 "Cytotoxicity_AD": ad_stat_cyt.values[0],
 
-                                "Hemolytic": hem_status,
-                                "Hemolytic_AD": ad_stat_hem.values[0],
+                                "Hemolysis": hem_status,
+                                "Hemolysis_AD": ad_stat_hem.values[0],
 
-                                "Cell-death": cdh_status,
-                                "Cell-death_AD": ad_stat_cdh.values[0]
+                                "Cell death": cdh_status,
+                                "Cell death_AD": ad_stat_cdh.values[0]
                             })
 
                         batch_result_df = pd.DataFrame(results)
