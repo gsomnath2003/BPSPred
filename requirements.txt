@@ -9,6 +9,8 @@ mordred==1.2.0
 peptides==0.5.0
 joblib==1.5.3
 openpyxl==3.1.5
-pillow
 rasar==0.1.1
 xgboost==3.1.2
+altair=5.0.0
+pillow
+peptides
