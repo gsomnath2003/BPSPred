@@ -14,9 +14,9 @@ BPSPred is a web-based computational platform developed to support the systemati
 
 The first module provides a multi-endpoint framework for evaluating the safety profiles of bioactive peptides. It supports individual peptide analysis and batch processing through Excel input, with applicability-domain assessment to help interpret prediction reliability.
 
-### Module 2.0 – Proinflammatory Immunotoxicity Prediction
+### Module 2.0 – Proinflammatory Risk Prediction
 
-The second module extends BPSPred by introducing a dedicated framework for assessing the proinflammatory potential of peptides. It supports batch processing through Manual, Excel, and FASTA inputs.
+The second module extends BPSPred by introducing a dedicated framework for assessing the proinflammatory risk potential of peptides. It supports batch processing through Manual, Excel, and FASTA inputs.
 
 ## Key Features
 
