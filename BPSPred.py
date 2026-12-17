@@ -1842,7 +1842,7 @@ elif page == "🧠  About Models":
     </h3>
 
     <p style="color:#334155 !important;font-size:22px !important;line-height:2 !important; font-weight:400 !important;">
-    The BPSPred proinflammatory- induced risk assesment model was developed
+    The BPSPred proinflammatory risk assesment model was developed
     using a curated peptide dataset and a hybrid computational
     framework integrating machine learning and sequence similarity
     analysis. An XGBRFClassifier was employed to capture
@@ -1864,7 +1864,7 @@ elif page == "🧠  About Models":
 
     <p style="color:#334155 !important;font-size:22px !important;line-height:2 !important; font-weight:400 !important;">
     This hybrid approach provides an additional computational
-    dimension for evaluating the potential proinflammatory-inducing risk of bioactive peptides within the integrated
+    dimension for evaluating the potential proinflammatory risk of bioactive peptides within the integrated
     BPSPred safety assessment framework.
     </p>
 
@@ -2125,7 +2125,7 @@ elif page == "📊  Datasets":
     st.divider()
 
     # PROINFLAMMATORY RISK
-    st.markdown("### Proinflammatory-inducing Risk")
+    st.markdown("### Proinflammatory Risk")
 
     c13, c14 = st.columns(2)
 
@@ -3031,21 +3031,21 @@ if page == "🏠  Home":
     """, unsafe_allow_html=True)
 
     
-    # PROINFLAMMATORY Risk CARD
+    # PROINFLAMMATORY RISK CARD
     st.html("""
     <style>
-    .immunotoxicity-card {
+    .risk-card {
         transition:all 0.25s ease;
     }
 
-    .immunotoxicity-card:hover {
+    .risk-card:hover {
         transform:translateY(-5px);
         box-shadow:0 14px 32px rgba(9,67,98,0.15);
         border-color:#E58A45;
     }
     </style>
 
-    <div class="immunotoxicity-card" style="
+    <div class="risk-card" style="
         width:100%;
         padding:22px;
         background:#FFFFFF;
@@ -3063,7 +3063,7 @@ if page == "🏠  Home":
             margin-bottom:8px;
             color:#000000;
         ">
-            Proinflammatory Immunotoxicity
+            Proinflammatory Risk
         </div>
 
         <div style="
@@ -3073,7 +3073,7 @@ if page == "🏠  Home":
             line-height:1.5;
             color:#475569;
         ">
-            Predict peptide-associated proinflammatory potential.
+            Predict peptide-associated proinflammatory safety potential.
         </div>
     </div>
     """)
