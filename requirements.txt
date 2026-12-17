@@ -11,4 +11,4 @@ joblib==1.5.3
 openpyxl==3.1.5
 pillow
 rasar==0.1.1
-xgboost==2.1.4
+xgboost==3.1.2
